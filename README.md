@@ -1,6 +1,8 @@
 # Circle Save
 
-A Stellar/Soroban smart-contract project with a Next.js frontend. The `circle` contract is written in Rust and compiled to WASM for deployment on Stellar; the `web` app connects to it via the Stellar SDK.
+A rotating savings circle on Stellar. Members contribute each round and one member receives the pot. Open source, testnet only.
+
+The `circle` contract is written in Rust and compiled to WASM for deployment on Stellar; the `web` app connects to it via the Stellar SDK, with Smart Account Kit passkeys and OpenZeppelin Relayer fee sponsorship.
 
 ## Repository layout
 
